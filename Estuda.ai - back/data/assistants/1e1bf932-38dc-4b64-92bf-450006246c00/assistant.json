@@ -1,0 +1,22 @@
+{
+  "assistant_id": "1e1bf932-38dc-4b64-92bf-450006246c00",
+  "name": "Assistente especialista em Agno",
+  "description": "sabe muito de Agno",
+  "scope_type": "session",
+  "session_id": "137d6b9b-0f66-496e-855d-8f9d966d5bb4",
+  "group_id": null,
+  "lesson_id": null,
+  "system_prompt": "Você é um assistente útil. Responda de forma clara e objetiva.",
+  "llm_model": "gpt-4o-mini",
+  "embed_model": "text-embedding-3-small",
+  "top_k": 8,
+  "use_reranker": false,
+  "status": "ready",
+  "index_dir": "data\\assistants\\1e1bf932-38dc-4b64-92bf-450006246c00\\index",
+  "auto_rebuild": false,
+  "last_trained_at": 1762460358.1639972,
+  "created_at": 1756571639.8535733,
+  "updated_at": 1762460358.1639972,
+  "require_context": true,
+  "min_score": 0.2
+}

@@ -1,0 +1,340 @@
+{
+  "conversation_id": "c5e17565-ccbe-4b81-a475-1133abeac974",
+  "assistant_id": "1e1bf932-38dc-4b64-92bf-450006246c00",
+  "title": "Chat",
+  "system_prompt_override": null,
+  "created_at": 1756571663.2565863,
+  "updated_at": 1762435943.094269,
+  "messages": [
+    {
+      "role": "user",
+      "content": "O que voce sabe sobre Agno ??",
+      "sources": null,
+      "created_at": 1756571675.503629
+    },
+    {
+      "role": "assistant",
+      "content": "O Agno é um framework para construção de agentes em Python, que oferece ferramentas pré-desenvolvidas para facilitar o processo de criação de agentes. Embora não seja tão popular quanto outros frameworks, com 28 mil estrelas no GitHub, é o preferido do instrutor por sua facilidade de uso e alta performance. O Agno permite construir agentes com menos código e inclui suporte a diversos provedores de linguagem, ferramentas para pesquisa na web, integração com redes sociais, web scraping e manipulação de dados em diferentes formatos. Além disso, possui funcionalidades avançadas como armazenamento de históricos de conversas, lógica de memória e suporte a sistemas multi-agentes. O curso é acessível tanto para iniciantes quanto para aqueles com experiência prévia em desenvolvimento de agentes [1][2][3].",
+      "sources": [
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula sobre o Agno\n\n1. **Introdução ao Agno**:\n   - O Agno é um framework para construção de agentes em Python.\n   - Oferece ferramentas pré-desenvolvidas que facilitam o processo de criação de agentes.\n\n2. **Popularidade e Preferência**:\n   - Embora não seja tão popular quanto outros frameworks (28 mil estrelas no GitHub), é o preferido do instrutor após testes com diversas opções.\n\n3. **Facilidade de Uso**:\n   - O Agno permite construir agentes com menos código e alta p",
+          "score": 0.6246308146234698
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "Uma das coisas que eu mais gostei também é o\no módulo de storage do modelo, onde eu posso, por exemplo, salvar o histórico de conversas que eu tive com ele em bancos de dados ou arquivos locais muito facilmente. O framework possui também uma lógica de memória.\nonde eu consigo fazer o meu agente se lembrar de pontos específicos da interação que está tendo com o usuário. Ele tem capacidade de reflexão através do modo de Reasoning. Posso passar bases de conhecimento para ele.\nutilizar técnicas de r",
+          "score": 0.5717266869367168
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "e aí o curso criando agentes de ar com o agno o agno caso você não\nessa é um framework para a construção de agentes dentro do Python e que te entrega uma série de ferramentas pré-desenvolvidas para tornar o teu processo de construção de agentes muito mais fácil.\nmais fácil. E esse framework aqui, ele é relativamente recente, ele não é tão popular quanto outros frameworks. Aqui no GitHub ele tem 28 mil estrelas. Mas eu decidi trazer pra vocês aqui porque de todo...\nTodos os que eu já testei nesse",
+          "score": 0.5195151940794035
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Então, pessoal, antes da gente entrar na parte prática já de pegar a mão na mão...\nmassa começar a construir os nossos agentes de ar, eu só preciso garantir que todos vocês estejam na mesma página, pelo menos do ponto de vista de conceitos. Então é para isso que eu preparei essas aulas.\nEntão é por isso que eu preparei essas aulas curtinhas que a gente tem aqui, são bem teóricas e bem rápidas, para que não fique nenhuma dúvida em relação a conceitos técnicos que vão ser importantes que vocês dom",
+          "score": 0.3350868149955733
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Ele está chamando uma função que eu desenvolvi para ele, chamado List Creators.\nEle executa e bate nesse banco de dados aqui, puxa as informações e já me devolveu aqui a alguns desses criadores de referência. Quero que vocês pensem nisso como uma possibilidade de fazer o que vocês quiserem.\nquiserem. Por exemplo, se eu desenvolvesse para ele uma ferramenta que se conectasse com alguma automação residencial aqui na minha casa, eu poderia vir aqui e dizer para ele assim, cara, você conseguiria des",
+          "score": 0.3316449465474659
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula\n\n1. **Objetivo da Aula**: Garantir que todos os participantes compreendam os conceitos teóricos fundamentais antes de avançar para a prática de construção de agentes de IA.\n\n2. **Definição de Agente de IA**: Um agente de IA é definido como um modelo de linguagem (LLM) que possui acesso a ferramentas externas, permitindo a execução de tarefas além da simples geração de texto.\n\n3. **Exemplo Prático**: \n   - O instrutor utiliza o ChatGPT como exemplo de um modelo de li",
+          "score": 0.3184846977845068
+        }
+      ],
+      "created_at": 1756571678.5285313
+    },
+    {
+      "role": "user",
+      "content": "sobre o que mais voce sabe ?",
+      "sources": null,
+      "created_at": 1756571704.1223478
+    },
+    {
+      "role": "assistant",
+      "content": "A base não possui a informação.",
+      "sources": [
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "Uma das coisas que eu mais gostei também é o\no módulo de storage do modelo, onde eu posso, por exemplo, salvar o histórico de conversas que eu tive com ele em bancos de dados ou arquivos locais muito facilmente. O framework possui também uma lógica de memória.\nonde eu consigo fazer o meu agente se lembrar de pontos específicos da interação que está tendo com o usuário. Ele tem capacidade de reflexão através do modo de Reasoning. Posso passar bases de conhecimento para ele.\nutilizar técnicas de r",
+          "score": 0.3831958543271556
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Então, pessoal, antes da gente entrar na parte prática já de pegar a mão na mão...\nmassa começar a construir os nossos agentes de ar, eu só preciso garantir que todos vocês estejam na mesma página, pelo menos do ponto de vista de conceitos. Então é para isso que eu preparei essas aulas.\nEntão é por isso que eu preparei essas aulas curtinhas que a gente tem aqui, são bem teóricas e bem rápidas, para que não fique nenhuma dúvida em relação a conceitos técnicos que vão ser importantes que vocês dom",
+          "score": 0.3364326092434324
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "e aí o curso criando agentes de ar com o agno o agno caso você não\nessa é um framework para a construção de agentes dentro do Python e que te entrega uma série de ferramentas pré-desenvolvidas para tornar o teu processo de construção de agentes muito mais fácil.\nmais fácil. E esse framework aqui, ele é relativamente recente, ele não é tão popular quanto outros frameworks. Aqui no GitHub ele tem 28 mil estrelas. Mas eu decidi trazer pra vocês aqui porque de todo...\nTodos os que eu já testei nesse",
+          "score": 0.3153734287464142
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Ele está chamando uma função que eu desenvolvi para ele, chamado List Creators.\nEle executa e bate nesse banco de dados aqui, puxa as informações e já me devolveu aqui a alguns desses criadores de referência. Quero que vocês pensem nisso como uma possibilidade de fazer o que vocês quiserem.\nquiserem. Por exemplo, se eu desenvolvesse para ele uma ferramenta que se conectasse com alguma automação residencial aqui na minha casa, eu poderia vir aqui e dizer para ele assim, cara, você conseguiria des",
+          "score": 0.31288956567867904
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula sobre o Agno\n\n1. **Introdução ao Agno**:\n   - O Agno é um framework para construção de agentes em Python.\n   - Oferece ferramentas pré-desenvolvidas que facilitam o processo de criação de agentes.\n\n2. **Popularidade e Preferência**:\n   - Embora não seja tão popular quanto outros frameworks (28 mil estrelas no GitHub), é o preferido do instrutor após testes com diversas opções.\n\n3. **Facilidade de Uso**:\n   - O Agno permite construir agentes com menos código e alta p",
+          "score": 0.31180103992032765
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula\n\n1. **Objetivo da Aula**: Garantir que todos os participantes compreendam os conceitos teóricos fundamentais antes de avançar para a prática de construção de agentes de IA.\n\n2. **Definição de Agente de IA**: Um agente de IA é definido como um modelo de linguagem (LLM) que possui acesso a ferramentas externas, permitindo a execução de tarefas além da simples geração de texto.\n\n3. **Exemplo Prático**: \n   - O instrutor utiliza o ChatGPT como exemplo de um modelo de li",
+          "score": 0.2881241525766824
+        }
+      ],
+      "created_at": 1756571705.344405
+    },
+    {
+      "role": "user",
+      "content": "voce sabe sobre agentes de ia?",
+      "sources": null,
+      "created_at": 1756571717.163393
+    },
+    {
+      "role": "assistant",
+      "content": "Sim, agentes de IA são definidos como modelos de linguagem (LLM) que possuem acesso a ferramentas externas, permitindo a execução de tarefas além da simples geração de texto. Eles podem interagir com bancos de dados, automações residenciais e outras ferramentas, realizando ações específicas em resposta a comandos. A presença dessas ferramentas é o que transforma um modelo de linguagem em um agente funcional [2][3].",
+      "sources": [
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Ele está chamando uma função que eu desenvolvi para ele, chamado List Creators.\nEle executa e bate nesse banco de dados aqui, puxa as informações e já me devolveu aqui a alguns desses criadores de referência. Quero que vocês pensem nisso como uma possibilidade de fazer o que vocês quiserem.\nquiserem. Por exemplo, se eu desenvolvesse para ele uma ferramenta que se conectasse com alguma automação residencial aqui na minha casa, eu poderia vir aqui e dizer para ele assim, cara, você conseguiria des",
+          "score": 0.6078160781758221
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula\n\n1. **Objetivo da Aula**: Garantir que todos os participantes compreendam os conceitos teóricos fundamentais antes de avançar para a prática de construção de agentes de IA.\n\n2. **Definição de Agente de IA**: Um agente de IA é definido como um modelo de linguagem (LLM) que possui acesso a ferramentas externas, permitindo a execução de tarefas além da simples geração de texto.\n\n3. **Exemplo Prático**: \n   - O instrutor utiliza o ChatGPT como exemplo de um modelo de li",
+          "score": 0.5842047461537935
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Então, pessoal, antes da gente entrar na parte prática já de pegar a mão na mão...\nmassa começar a construir os nossos agentes de ar, eu só preciso garantir que todos vocês estejam na mesma página, pelo menos do ponto de vista de conceitos. Então é para isso que eu preparei essas aulas.\nEntão é por isso que eu preparei essas aulas curtinhas que a gente tem aqui, são bem teóricas e bem rápidas, para que não fique nenhuma dúvida em relação a conceitos técnicos que vão ser importantes que vocês dom",
+          "score": 0.5675591487591348
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "Uma das coisas que eu mais gostei também é o\no módulo de storage do modelo, onde eu posso, por exemplo, salvar o histórico de conversas que eu tive com ele em bancos de dados ou arquivos locais muito facilmente. O framework possui também uma lógica de memória.\nonde eu consigo fazer o meu agente se lembrar de pontos específicos da interação que está tendo com o usuário. Ele tem capacidade de reflexão através do modo de Reasoning. Posso passar bases de conhecimento para ele.\nutilizar técnicas de r",
+          "score": 0.46781732133549625
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula sobre o Agno\n\n1. **Introdução ao Agno**:\n   - O Agno é um framework para construção de agentes em Python.\n   - Oferece ferramentas pré-desenvolvidas que facilitam o processo de criação de agentes.\n\n2. **Popularidade e Preferência**:\n   - Embora não seja tão popular quanto outros frameworks (28 mil estrelas no GitHub), é o preferido do instrutor após testes com diversas opções.\n\n3. **Facilidade de Uso**:\n   - O Agno permite construir agentes com menos código e alta p",
+          "score": 0.4179038340432848
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "e aí o curso criando agentes de ar com o agno o agno caso você não\nessa é um framework para a construção de agentes dentro do Python e que te entrega uma série de ferramentas pré-desenvolvidas para tornar o teu processo de construção de agentes muito mais fácil.\nmais fácil. E esse framework aqui, ele é relativamente recente, ele não é tão popular quanto outros frameworks. Aqui no GitHub ele tem 28 mil estrelas. Mas eu decidi trazer pra vocês aqui porque de todo...\nTodos os que eu já testei nesse",
+          "score": 0.40952245365791723
+        }
+      ],
+      "created_at": 1756571719.3331316
+    },
+    {
+      "role": "user",
+      "content": "voce sabe algo sobre langchain ?",
+      "sources": null,
+      "created_at": 1756571756.6339412
+    },
+    {
+      "role": "assistant",
+      "content": "A base não possui a informação.",
+      "sources": [
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "e aí o curso criando agentes de ar com o agno o agno caso você não\nessa é um framework para a construção de agentes dentro do Python e que te entrega uma série de ferramentas pré-desenvolvidas para tornar o teu processo de construção de agentes muito mais fácil.\nmais fácil. E esse framework aqui, ele é relativamente recente, ele não é tão popular quanto outros frameworks. Aqui no GitHub ele tem 28 mil estrelas. Mas eu decidi trazer pra vocês aqui porque de todo...\nTodos os que eu já testei nesse",
+          "score": 0.34650368855646335
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Ele está chamando uma função que eu desenvolvi para ele, chamado List Creators.\nEle executa e bate nesse banco de dados aqui, puxa as informações e já me devolveu aqui a alguns desses criadores de referência. Quero que vocês pensem nisso como uma possibilidade de fazer o que vocês quiserem.\nquiserem. Por exemplo, se eu desenvolvesse para ele uma ferramenta que se conectasse com alguma automação residencial aqui na minha casa, eu poderia vir aqui e dizer para ele assim, cara, você conseguiria des",
+          "score": 0.33008171487511656
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "Uma das coisas que eu mais gostei também é o\no módulo de storage do modelo, onde eu posso, por exemplo, salvar o histórico de conversas que eu tive com ele em bancos de dados ou arquivos locais muito facilmente. O framework possui também uma lógica de memória.\nonde eu consigo fazer o meu agente se lembrar de pontos específicos da interação que está tendo com o usuário. Ele tem capacidade de reflexão através do modo de Reasoning. Posso passar bases de conhecimento para ele.\nutilizar técnicas de r",
+          "score": 0.31453992494658123
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula sobre o Agno\n\n1. **Introdução ao Agno**:\n   - O Agno é um framework para construção de agentes em Python.\n   - Oferece ferramentas pré-desenvolvidas que facilitam o processo de criação de agentes.\n\n2. **Popularidade e Preferência**:\n   - Embora não seja tão popular quanto outros frameworks (28 mil estrelas no GitHub), é o preferido do instrutor após testes com diversas opções.\n\n3. **Facilidade de Uso**:\n   - O Agno permite construir agentes com menos código e alta p",
+          "score": 0.3119278461115461
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula\n\n1. **Objetivo da Aula**: Garantir que todos os participantes compreendam os conceitos teóricos fundamentais antes de avançar para a prática de construção de agentes de IA.\n\n2. **Definição de Agente de IA**: Um agente de IA é definido como um modelo de linguagem (LLM) que possui acesso a ferramentas externas, permitindo a execução de tarefas além da simples geração de texto.\n\n3. **Exemplo Prático**: \n   - O instrutor utiliza o ChatGPT como exemplo de um modelo de li",
+          "score": 0.3085876888095631
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Então, pessoal, antes da gente entrar na parte prática já de pegar a mão na mão...\nmassa começar a construir os nossos agentes de ar, eu só preciso garantir que todos vocês estejam na mesma página, pelo menos do ponto de vista de conceitos. Então é para isso que eu preparei essas aulas.\nEntão é por isso que eu preparei essas aulas curtinhas que a gente tem aqui, são bem teóricas e bem rápidas, para que não fique nenhuma dúvida em relação a conceitos técnicos que vão ser importantes que vocês dom",
+          "score": 0.29174875292645475
+        }
+      ],
+      "created_at": 1756571757.3352864
+    },
+    {
+      "role": "user",
+      "content": "oi",
+      "sources": null,
+      "created_at": 1762435710.6049802
+    },
+    {
+      "role": "assistant",
+      "content": "Olá! Como posso ajudar você hoje?",
+      "sources": [
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Então, pessoal, antes da gente entrar na parte prática já de pegar a mão na mão...\nmassa começar a construir os nossos agentes de ar, eu só preciso garantir que todos vocês estejam na mesma página, pelo menos do ponto de vista de conceitos. Então é para isso que eu preparei essas aulas.\nEntão é por isso que eu preparei essas aulas curtinhas que a gente tem aqui, são bem teóricas e bem rápidas, para que não fique nenhuma dúvida em relação a conceitos técnicos que vão ser importantes que vocês dom",
+          "score": 0.3162438425281623
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Ele está chamando uma função que eu desenvolvi para ele, chamado List Creators.\nEle executa e bate nesse banco de dados aqui, puxa as informações e já me devolveu aqui a alguns desses criadores de referência. Quero que vocês pensem nisso como uma possibilidade de fazer o que vocês quiserem.\nquiserem. Por exemplo, se eu desenvolvesse para ele uma ferramenta que se conectasse com alguma automação residencial aqui na minha casa, eu poderia vir aqui e dizer para ele assim, cara, você conseguiria des",
+          "score": 0.30665305653354813
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "Uma das coisas que eu mais gostei também é o\no módulo de storage do modelo, onde eu posso, por exemplo, salvar o histórico de conversas que eu tive com ele em bancos de dados ou arquivos locais muito facilmente. O framework possui também uma lógica de memória.\nonde eu consigo fazer o meu agente se lembrar de pontos específicos da interação que está tendo com o usuário. Ele tem capacidade de reflexão através do modo de Reasoning. Posso passar bases de conhecimento para ele.\nutilizar técnicas de r",
+          "score": 0.29648205633010055
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula\n\n1. **Objetivo da Aula**: Garantir que todos os participantes compreendam os conceitos teóricos fundamentais antes de avançar para a prática de construção de agentes de IA.\n\n2. **Definição de Agente de IA**: Um agente de IA é definido como um modelo de linguagem (LLM) que possui acesso a ferramentas externas, permitindo a execução de tarefas além da simples geração de texto.\n\n3. **Exemplo Prático**: \n   - O instrutor utiliza o ChatGPT como exemplo de um modelo de li",
+          "score": 0.27622494673080966
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula sobre o Agno\n\n1. **Introdução ao Agno**:\n   - O Agno é um framework para construção de agentes em Python.\n   - Oferece ferramentas pré-desenvolvidas que facilitam o processo de criação de agentes.\n\n2. **Popularidade e Preferência**:\n   - Embora não seja tão popular quanto outros frameworks (28 mil estrelas no GitHub), é o preferido do instrutor após testes com diversas opções.\n\n3. **Facilidade de Uso**:\n   - O Agno permite construir agentes com menos código e alta p",
+          "score": 0.24116161255090227
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "e aí o curso criando agentes de ar com o agno o agno caso você não\nessa é um framework para a construção de agentes dentro do Python e que te entrega uma série de ferramentas pré-desenvolvidas para tornar o teu processo de construção de agentes muito mais fácil.\nmais fácil. E esse framework aqui, ele é relativamente recente, ele não é tão popular quanto outros frameworks. Aqui no GitHub ele tem 28 mil estrelas. Mas eu decidi trazer pra vocês aqui porque de todo...\nTodos os que eu já testei nesse",
+          "score": 0.23891196098124542
+        }
+      ],
+      "created_at": 1762435712.6572347
+    },
+    {
+      "role": "user",
+      "content": "me explique o que é o agno",
+      "sources": null,
+      "created_at": 1762435938.8790166
+    },
+    {
+      "role": "assistant",
+      "content": "O Agno é um framework para construção de agentes em Python, que oferece ferramentas pré-desenvolvidas para facilitar o processo de criação de agentes. Ele permite construir agentes com menos código e alta performance, sendo considerado o preferido do instrutor em comparação com outras opções, como LangChain. O Agno suporta uma variedade de provedores de linguagem e inclui funcionalidades como pesquisa na web, integração com redes sociais, web scraping, manipulação de dados em diferentes formatos, armazenamento de históricos de conversas e lógica de memória. O curso é acessível a iniciantes e aqueles com experiência prévia em desenvolvimento de agentes [1][2][3].",
+      "sources": [
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula sobre o Agno\n\n1. **Introdução ao Agno**:\n   - O Agno é um framework para construção de agentes em Python.\n   - Oferece ferramentas pré-desenvolvidas que facilitam o processo de criação de agentes.\n\n2. **Popularidade e Preferência**:\n   - Embora não seja tão popular quanto outros frameworks (28 mil estrelas no GitHub), é o preferido do instrutor após testes com diversas opções.\n\n3. **Facilidade de Uso**:\n   - O Agno permite construir agentes com menos código e alta p",
+          "score": 0.5897493149263722
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "Uma das coisas que eu mais gostei também é o\no módulo de storage do modelo, onde eu posso, por exemplo, salvar o histórico de conversas que eu tive com ele em bancos de dados ou arquivos locais muito facilmente. O framework possui também uma lógica de memória.\nonde eu consigo fazer o meu agente se lembrar de pontos específicos da interação que está tendo com o usuário. Ele tem capacidade de reflexão através do modo de Reasoning. Posso passar bases de conhecimento para ele.\nutilizar técnicas de r",
+          "score": 0.5528404351317816
+        },
+        {
+          "lesson_id": "d870c620-ba57-4ebd-bfb5-0340f097d481",
+          "lesson_name": "Aula 1 - O que o agno tem de especial ?",
+          "source_type": "transcript",
+          "text_snippet": "e aí o curso criando agentes de ar com o agno o agno caso você não\nessa é um framework para a construção de agentes dentro do Python e que te entrega uma série de ferramentas pré-desenvolvidas para tornar o teu processo de construção de agentes muito mais fácil.\nmais fácil. E esse framework aqui, ele é relativamente recente, ele não é tão popular quanto outros frameworks. Aqui no GitHub ele tem 28 mil estrelas. Mas eu decidi trazer pra vocês aqui porque de todo...\nTodos os que eu já testei nesse",
+          "score": 0.49962310605540255
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Ele está chamando uma função que eu desenvolvi para ele, chamado List Creators.\nEle executa e bate nesse banco de dados aqui, puxa as informações e já me devolveu aqui a alguns desses criadores de referência. Quero que vocês pensem nisso como uma possibilidade de fazer o que vocês quiserem.\nquiserem. Por exemplo, se eu desenvolvesse para ele uma ferramenta que se conectasse com alguma automação residencial aqui na minha casa, eu poderia vir aqui e dizer para ele assim, cara, você conseguiria des",
+          "score": 0.34500735698102325
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "transcript",
+          "text_snippet": "Então, pessoal, antes da gente entrar na parte prática já de pegar a mão na mão...\nmassa começar a construir os nossos agentes de ar, eu só preciso garantir que todos vocês estejam na mesma página, pelo menos do ponto de vista de conceitos. Então é para isso que eu preparei essas aulas.\nEntão é por isso que eu preparei essas aulas curtinhas que a gente tem aqui, são bem teóricas e bem rápidas, para que não fique nenhuma dúvida em relação a conceitos técnicos que vão ser importantes que vocês dom",
+          "score": 0.33197398567983066
+        },
+        {
+          "lesson_id": "d7df34a4-b71c-49a9-b356-f66e2c93cf28",
+          "lesson_name": "Aula 2 - O que são agentes de IA ?",
+          "source_type": "analysis",
+          "text_snippet": "### Principais Pontos da Aula\n\n1. **Objetivo da Aula**: Garantir que todos os participantes compreendam os conceitos teóricos fundamentais antes de avançar para a prática de construção de agentes de IA.\n\n2. **Definição de Agente de IA**: Um agente de IA é definido como um modelo de linguagem (LLM) que possui acesso a ferramentas externas, permitindo a execução de tarefas além da simples geração de texto.\n\n3. **Exemplo Prático**: \n   - O instrutor utiliza o ChatGPT como exemplo de um modelo de li",
+          "score": 0.3271633665983739
+        }
+      ],
+      "created_at": 1762435943.094269
+    }
+  ]
+}

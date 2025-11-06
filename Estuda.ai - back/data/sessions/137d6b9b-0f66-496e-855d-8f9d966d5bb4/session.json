@@ -1,0 +1,12 @@
+{
+  "session_id": "137d6b9b-0f66-496e-855d-8f9d966d5bb4",
+  "name": "Criando Agentes Com Agno",
+  "prompt": "Essas transcrições são sobre um curso de Agno. Quero que extraia insights e liste os principais pontos da aula e gere um resumo.",
+  "language": "pt-br",
+  "created_at": 1755557359.3626323,
+  "running": false,
+  "transcript": "",
+  "chunks_processed": 0,
+  "seconds_captured": 0.0,
+  "last_analysis": null
+}
